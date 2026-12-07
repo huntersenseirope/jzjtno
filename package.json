@@ -1,0 +1,43 @@
+{
+  "name": "botmax",
+  "version": "0.2.0",
+  "description": "BotMAX — добавь своего бота в MAX (бывший VK Messenger): Telegram Bot API поверх официального MAX Bot API. OpenClaw / Hermes / любой grammY-бот в MAX одной командой.",
+  "keywords": [
+    "max",
+    "messenger",
+    "vk",
+    "telegram",
+    "bot-api",
+    "grammy",
+    "openclaw",
+    "bridge",
+    "chatbot"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "botmax": "bridge.js"
+  },
+  "main": "bridge.js",
+  "files": [
+    "bridge.js",
+    "certs/",
+    "install.sh",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test bridge.menu.test.js bridge.media.test.js bridge.forward.test.js",
+    "start": "node bridge.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DemoMY/BotMAX.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DemoMY/BotMAX/issues"
+  },
+  "homepage": "https://github.com/DemoMY/BotMAX"
+}

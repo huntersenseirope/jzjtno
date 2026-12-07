@@ -1,0 +1,22 @@
+# local runtime state — never commit
+state.json
+.env
+*.tmp
+.bak-*
+
+# runtime media persistence
+inbound/
+
+# CI / tooling
+node_modules/
+*.log
+.DS_Store
+
+# knowledge graph (generated)
+graphify-out/
+
+# editor/OS noise
+*.swp
+.idea/
+.vscode/
+npm-debug.log*
